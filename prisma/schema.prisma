@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Note {
+  id          Int     @id @default(autoincrement())
+  title       String
+  priority    String
+  category    String
+  description String?
+
+  @@map("notes")
+}
+
+enum category_type {
+  Work
+  Personal
+  Ideas
+}
+
+enum priority_level {
+  High
+  Medium
+  Low
+}
