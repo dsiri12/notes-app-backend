@@ -1,5 +1,4 @@
 import type { Request, Response } from "express";
-// import * as noteService from "../services/noteService.js";
 import * as noteRepo from "../repositories/noteRepository.js"
 
 // controller
